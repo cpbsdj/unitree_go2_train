@@ -8,6 +8,8 @@
 ##
 # Register Gym environments.
 ##
+import os
+import toml
 
 from isaaclab_tasks.utils import import_packages
 

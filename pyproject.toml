@@ -140,3 +140,26 @@ ignore-words-list = "haa,slq,collapsable,buss,reacher,thirdparty"
 markers = [
     "isaacsim_ci: mark test to run in isaacsim ci",
 ]
+
+[project]
+name = "unitree_go2"
+version = "0.1.0"
+description = "Unitree Go2 environment for Isaac Lab"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "Xinyan Chen", email = "xinyanchen0130@mail.ustc.edu.cn"},
+]
+dependencies = [
+    "psutil",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["source"]                 # 包在 source/ 下
+
+[project.entry-points."isaaclab.task"]
+unitree_go2 = "unitree_go2.tasks.manager_based.unitree_go2:__init__"

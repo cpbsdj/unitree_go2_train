@@ -176,6 +176,12 @@ def main(env_cfg: ManagerBasedRLEnvCfg | DirectRLEnvCfg | DirectMARLEnvCfg, agen
 
     # reset environment
     obs = env.get_observations()
+
+    # 添加这行来检查机器人位置
+    #print(f"[DEBUG] Robot base position: {env.unwrapped.scene['robot'].data.root_pos_w}")
+
+
+
     timestep = 0
     # simulate environment
     while simulation_app.is_running():
